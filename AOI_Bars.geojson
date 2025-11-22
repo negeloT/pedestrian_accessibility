@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "AOI_Bars",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "area": 0.001669, "perimeter": 0.157437 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 69.401675, 53.266316 ], [ 69.390812, 53.268125 ], [ 69.376802, 53.276274 ], [ 69.363143, 53.285744 ], [ 69.381201, 53.311423 ], [ 69.392384, 53.31237 ], [ 69.420541, 53.287182 ], [ 69.418274, 53.271549 ], [ 69.401675, 53.266316 ] ] ] } }
+]
+}
